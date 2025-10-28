@@ -1,0 +1,13 @@
+id,name,priority,min_staff
+ER_Triage,Emergency Triage,10,2
+Critical_Care,Critical Patient Care,10,1
+Surgery,Surgical Procedures,9,3
+Medication,Medication Administration,8,2
+Patient_Monitoring,Patient Monitoring,7,1
+Diagnostic_Test,Diagnostic Testing,7,1
+Consultation,Patient Consultation,6,1
+Discharge,Patient Discharge,6,1
+Admin,Administrative Work,4,1
+Cleaning,Area Cleaning,3,1
+Equipment,Equipment Maintenance,3,1
+Training,Staff Training,2,1
